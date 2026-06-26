@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS bankdb;
+USE bankdb;
+
+CREATE TABLE IF NOT EXISTS accounts(
+ account_no INT PRIMARY KEY AUTO_INCREMENT,
+ name VARCHAR(50) NOT NULL,
+ phone VARCHAR(15) NOT NULL,
+ address VARCHAR(100),
+ balance DOUBLE NOT NULL CHECK(balance>=0)
+);
